@@ -4,10 +4,10 @@ Flask-Cors==6.0.5
 Flask-Limiter==4.1.1
 Flask-Migrate==4.1.0
 Flask-SQLAlchemy==3.1.1
-gunicorn==26.2.0
-httpx==0.28.1
-psycopg[binary]==3.3.6
+gunicorn==27.0.1
+httpx==0.29.0
+psycopg[binary]==3.3.9
 PyJWT[crypto]==2.15.1
 python-decouple==3.8
 python-dotenv==1.2.4
-SQLAlchemy==2.1.6
+SQLAlchemy==2.1.9
